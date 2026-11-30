@@ -4,7 +4,7 @@ title: UT2 — Prácticas de microblogging
 
 # Prácticas de microblogging
 
-La práctica principal de la unidad es el **[Ejercicio 6 — Mi bitácora](#ejercicio-6)**: en ella aplicas todo lo que has visto en [Qué es el microblogging](microblogging.md) y [Escribir para microblogging](escribir-microblogging.md).
+La práctica principal de la unidad es el **[Ejercicio 6 — Mi bitácora](#ejercicio-6)**: en ella aplicas todo lo que has visto en [Qué es el microblogging](microblogging.md) y [Escribir para microblogging](escribir-microblogging.md). El **[Ejercicio 7 — Comparte tu bitácora](#ejercicio-7)** la completa con lo que verás en [Interacción multiplataforma](multiplataforma.md). Los dos se entregan juntos, en el repositorio de tu bitácora.
 
 Los **ejercicios 1 a 5 son opcionales**. Sirven para repasar la teoría antes de ponerte con la bitácora o si quieres practicar más. Los ejercicios 3, 4 y 5 te vienen bien para preparar el hilo y la foto con licencia que pide el ejercicio 6.
 
@@ -219,4 +219,39 @@ Antes de empezar, monta tu bitácora siguiendo [Montar tu bitácora](bitacora.md
 
 ---
 
-[⬅ Volver a UT2](index.md) · [Qué es el microblogging](microblogging.md) · [Escribir para microblogging](escribir-microblogging.md) · [Montar tu bitácora](bitacora.md) · [Prácticas de microblogging](practicas-microblogging.md) · [Entrega y evaluación](evaluacion.md)
+## Ejercicio 7 — Comparte tu bitácora {#ejercicio-7}
+
+**Objetivo:** conectar tu bitácora con otras plataformas: que se pueda compartir con un clic y que muestre una vista previa correcta cuando alguien pegue su enlace.
+
+Antes de empezar, lee [Interacción multiplataforma](multiplataforma.md). Este ejercicio forma parte de la bitácora que entregas y se evalúa en el indicador **A7** de la [rúbrica](evaluacion.md).
+
+**Enunciado**
+
+1. **Prepara la imagen de la tarjeta.** Elige una foto tuya o con licencia que represente tu bitácora, sin personas reconocibles. Recórtala en formato apaisado (unos 1200 × 630 píxeles) y guárdala como `img/portada.jpg` o `img/portada.png`.
+2. **Escribe los metadatos.** En el `<head>` de `index.html`:
+   - cambia el `<title>` por el nombre de tu bitácora y añade una `<meta name="description">`;
+   - añade las etiquetas `og:type`, `og:locale`, `og:url`, `og:title`, `og:description`, `og:image` y `og:image:alt`, y la etiqueta `twitter:card`;
+   - en `og:url` y `og:image` usa la URL **completa** de tu bitácora publicada.
+3. **Añade la barra de compartir.** Entre la cabecera y el `<main>`, crea un `<aside class="compartir">` con enlaces para compartir tu bitácora en **al menos tres** plataformas:
+   - una de microblogging federada o descentralizada (**Mastodon** o **Bluesky**);
+   - una de mensajería (**WhatsApp** o **Telegram**);
+   - otra a tu elección.
+
+   El texto que se comparte lleva el nombre de tu bitácora y su URL, y está **codificado**. Los enlaces se abren en una pestaña nueva.
+4. **Dale estilo** a la barra en `css/estilos.css`, con los colores de tu bitácora.
+5. **Prueba los enlaces** con Live Server: cada uno abre el editor de su plataforma con tu texto completo, incluido lo que va detrás de un `#`. No hace falta que publiques nada.
+6. **Comprueba la vista previa.** Haz `commit` y `push`, espera uno o dos minutos y pega la URL de tu bitácora en un chat de Teams contigo mismo, o en [opengraph.xyz](https://www.opengraph.xyz). Debe salir una tarjeta con tu título, tu descripción y tu imagen. Si algo falla, corrígelo y vuelve a probar con `?v=2` al final de la URL.
+
+**Resultado esperado:** al pegar la URL de tu bitácora en Teams o en otra plataforma aparece una tarjeta con el nombre de la bitácora, una frase que la describe y su imagen de portada. Debajo de la cabecera hay una barra con al menos tres enlaces que abren el editor de cada plataforma con el texto ya escrito.
+
+**Entrega:** en el mismo repositorio de la bitácora: `index.html`, `css/estilos.css` y la imagen `img/portada.jpg` (o `.png`).
+
+**Ampliación (opcional):**
+
+- **Inserta un post de otra plataforma** (Bluesky o Mastodon) en un post de tipo **Repost**, con tu comentario e integrado en el diseño de tu bitácora. Es lo que pide el nivel Sobresaliente del indicador A7.
+- **Comparte un post concreto.** Dale un `id` a uno de tus posts (por ejemplo, `<article class="post" id="hilo-lechugas">`) y añade en su pie un enlace para compartirlo cuya URL termine en `#hilo-lechugas`. Recuerda que, dentro del texto que compartes, ese `#` va codificado (`%23`).
+- Añade un enlace para compartir por **correo** con `mailto:`, con el asunto y el cuerpo ya escritos.
+
+---
+
+[⬅ Volver a UT2](index.md) · [Qué es el microblogging](microblogging.md) · [Escribir para microblogging](escribir-microblogging.md) · [Montar tu bitácora](bitacora.md) · [Interacción multiplataforma](multiplataforma.md) · [Prácticas de microblogging](practicas-microblogging.md) · [Entrega y evaluación](evaluacion.md)
