@@ -13,9 +13,9 @@ No se evalúa solo el resultado: también **cómo habéis colaborado**. Por eso 
 | Parte | Qué es | Dónde |
 |---|---|---|
 | **A. Portfolio** | Un documento individual con la pieza de tu grupo y las pruebas de tu colaboración (ver abajo) | Tarea **UT3 · Portfolio** de Teams |
-| **B. Coevaluación** | Valoras el trabajo de tus compañeros de grupo | Formulario de Forms, en clase el viernes 11/12 |
+| **B. Coevaluación** | Valoras el trabajo de tus compañeros de grupo | Formulario de Forms, en clase el martes 15/12 |
 
-**Fecha de entrega:** viernes 11 de diciembre, a las 23:59. Las entregas fuera de plazo siguen las normas de la programación.
+**Fecha de entrega:** martes 15 de diciembre, a las 14:30. Las entregas fuera de plazo siguen las normas de la programación.
 
 ## Cómo se calcula la nota
 
@@ -73,4 +73,4 @@ Valora con sinceridad y por lo que has visto en clase y en el historial, no por 
 
 ---
 
-[⬅ Volver a UT3](index.md) · [Trabajo colaborativo en la nube](trabajo-colaborativo.md) · [El reto](reto.md) · [Entrega y evaluación](evaluacion.md)
+[⬅ Volver a UT3](index.md) · [Trabajo colaborativo en la nube](trabajo-colaborativo.md) · [Formatos multimedia](formatos-multimedia.md) · [El reto](reto.md) · [Entrega y evaluación](evaluacion.md)

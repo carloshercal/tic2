@@ -11,10 +11,9 @@ En esta unidad vas a crear en grupo una **pieza multimedia** sobre el instituto 
 ## Contenidos
 
 1. [Trabajo colaborativo en la nube](trabajo-colaborativo.md)
-2. [El reto: pieza multimedia en grupo](reto.md)
-3. [Entrega y evaluación](evaluacion.md)
-
-*El resto de páginas se irán añadiendo a lo largo de la unidad.*
+2. [Formatos de imagen, audio y vídeo](formatos-multimedia.md)
+3. [El reto: pieza multimedia en grupo](reto.md)
+4. [Entrega y evaluación](evaluacion.md)
 
 ## Qué vas a aprender
 

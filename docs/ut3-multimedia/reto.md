@@ -62,7 +62,7 @@ Si elegís vídeo, el guion se escribe igual en Word y la revisión se hace igua
 7. **Gestionad la revisión que habéis recibido:** aceptad o rechazad cada cambio, responded a los comentarios y resolvedlos. Si rechazáis algo, explicad por qué en una respuesta.
 8. **Cread la pieza** en el canal: **+ Nuevo → Presentación de PowerPoint**, con el nombre `pieza`. Si hacéis vídeo, cread el proyecto de Clipchamp y guardadlo en la carpeta del canal.
 
-### Sesión 3 · Jueves 10/12
+### Sesiones 3 y 4 · Jueves 10/12 y viernes 11/12
 
 9. **Producid la pieza** siguiendo el guion. Requisitos mínimos:
    - Al menos **una imagen propia** y **una imagen ajena con licencia CC**.
@@ -72,11 +72,11 @@ Si elegís vídeo, el guion se escribe igual en Word y la revisión se hace igua
    - Una **diapositiva final de créditos** con el autor, el sitio, la licencia y el enlace de cada material ajeno.
 10. **Revisad la pieza con comentarios.** PowerPoint en la web no tiene seguimiento de cambios: cada persona deja al menos un comentario en una diapositiva de otro compañero y quien la hizo lo resuelve.
 
-### Sesión 4 · Viernes 11/12
+### Sesión 5 · Martes 15/12
 
 11. **Últimos retoques.** Que no quede ningún comentario sin resolver.
 12. **Coevaluación** en Forms, en clase.
-13. **Portfolio individual**: prepáralo según [Entrega y evaluación](evaluacion.md) y entrégalo en la tarea de Teams antes de las **23:59**.
+13. **Portfolio individual**: prepáralo según [Entrega y evaluación](evaluacion.md) y entrégalo en la tarea de Teams antes de las **14:30**.
 
 ## Normas
 
@@ -97,9 +97,9 @@ En el canal de cada grupo, al terminar:
 
 | Qué | Dónde |
 |---|---|
-| Guion y pieza del grupo | Canal del grupo en Teams, pestaña **Archivos**. No se mueven ni se renombran después del viernes. |
-| Portfolio individual | Tarea **UT3 · Portfolio** de Teams, viernes 11/12 a las 23:59 |
-| Coevaluación | Formulario de Forms, en clase el viernes 11/12 |
+| Guion y pieza del grupo | Canal del grupo en Teams, pestaña **Archivos**. No se mueven ni se renombran después del martes 15/12. |
+| Portfolio individual | Tarea **UT3 · Portfolio** de Teams, martes 15/12 a las 14:30 |
+| Coevaluación | Formulario de Forms, en clase el martes 15/12 |
 
 ## Ampliación opcional
 
@@ -108,4 +108,4 @@ En el canal de cada grupo, al terminar:
 
 ---
 
-[⬅ Volver a UT3](index.md) · [Trabajo colaborativo en la nube](trabajo-colaborativo.md) · [El reto](reto.md) · [Entrega y evaluación](evaluacion.md)
+[⬅ Volver a UT3](index.md) · [Trabajo colaborativo en la nube](trabajo-colaborativo.md) · [Formatos multimedia](formatos-multimedia.md) · [El reto](reto.md) · [Entrega y evaluación](evaluacion.md)
