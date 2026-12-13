@@ -26,8 +26,8 @@ Para superar la materia, el alumnado debe alcanzar las siguientes **competencias
 |:-:|:-:|--------|:-:|--------|
 | 1 | 1 | Diseño de páginas web con HTML5, CSS y JavaScript | 28 | [`docs/ut1-html-css-js`](docs/ut1-html-css-js) |
 | 1 | 2 | Microblogging | 8 | [`docs/ut2-microblogging`](docs/ut2-microblogging) |
-| 1 | 3 | Multimedia | 6 | Próximamente |
-| 2 | 4 | Bases de datos | 20 | Próximamente |
+| 1 | 3 | Multimedia | 6 | [`docs/ut3-multimedia`](docs/ut3-multimedia) |
+| 2 | 4 | Bases de datos | 20 | [`docs/ut4-bases-datos`](docs/ut4-bases-datos) |
 | 2 | 5 | Maquetación avanzada | 6 | Próximamente |
 | 2 | 6 | Realidad virtual, aumentada y mixta | 14 | Próximamente |
 | 3 | 7 | Programación en Python | 41 | Próximamente |
