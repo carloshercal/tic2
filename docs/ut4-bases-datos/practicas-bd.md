@@ -103,7 +103,7 @@ La radio del instituto pone música en el recreo y quiere guardar sus canciones 
    VALUES ('Patio de luces', 'Los Recreos', 2023, 225, 0, 'pop');
    ```
 
-7. Crea una base de datos vacía llamada `ej02-canciones.db` ([cómo se hace](instalacion-sqlite.md#crear-una-base-de-datos-vacia)) y ábrela. En el editor de consultas, ejecuta **de una en una** las instrucciones de tu `.sql`: primero el `CREATE TABLE` y después cada `INSERT`. Si SQLite da un error, corrige el `.sql` y vuelve a ejecutarlo.
+7. Crea una base de datos vacía llamada `ej02-canciones.db` ([cómo se hace](instalacion-sqlite.md#crear-una-base-de-datos-vacia)) y ábrela. En el editor de consultas, ejecuta **de una en una** las instrucciones de tu `.sql` con `Mayús + Intro`: primero el `CREATE TABLE` y después cada `INSERT`. Si SQLite da un error, corrige el `.sql` y vuelve a ejecutarlo.
 
 **Resultado esperado:** al abrir `ej02-canciones.db` aparece la tabla `canciones` con tres registros, numerados 1, 2 y 3, y con la duración en segundos. En el archivo `.md` están los problemas de la hoja, el diseño de la tabla y la justificación.
 

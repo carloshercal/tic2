@@ -78,11 +78,13 @@ También puedes leer los esquemas de todas las tablas abriendo **`liga.sql`**: e
 
 ## 5. Ejecutar tu primera consulta {#ejecutar-tu-primera-consulta}
 
-En el editor de consultas de la parte de abajo, elige la opción de consulta libre (*Custom Query*), escribe esto y ejecútalo:
+En el editor de consultas de la parte de abajo, elige la opción de consulta libre (*Custom Query*), escribe esto y ejecútalo con **`Mayús + Intro`**:
 
 ```sql
 SELECT * FROM equipos;
 ```
+
+> El botón ▶ de ejecutar no siempre responde. Usa el atajo de teclado `Mayús + Intro`, con el cursor dentro del editor de consultas.
 
 El resultado son los 6 equipos de la liga. `SELECT *` significa «dame todos los campos» y `FROM equipos`, «de la tabla `equipos`». Prueba ahora:
 
@@ -123,6 +125,7 @@ Con esta extensión los datos no se editan como en una hoja de cálculo: todo se
 - **Editar `liga.db` sin querer.** Los cambios se guardan al momento. Trabaja con una copia y, si la estropeas, descárgala otra vez.
 - **Abrir el archivo suelto en lugar de la carpeta.** Abre siempre la carpeta `ut4-bases-datos` con **Archivo → Abrir carpeta…** para ver todos tus archivos.
 - **Guardar `liga.sql` como `liga.sql.txt`.** Si el navegador añade `.txt`, cambia el nombre del archivo.
+- **Pulsar ▶ y que no pase nada.** Ejecuta la consulta con `Mayús + Intro`, con el cursor dentro del editor de consultas.
 - **Olvidar el punto y coma.** Cada instrucción SQL termina en `;`.
 
 ---
